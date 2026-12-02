@@ -1,0 +1,7 @@
+[
+  { "nudge_id": "n-01", "days_ago": 4,  "stage": "cart",     "site": "cornershop.example", "cart_total_cents": 3500, "cart_item_names": ["Smart Watch Band"],  "outcome": "declined" },
+  { "nudge_id": "n-02", "days_ago": 6,  "stage": "browsing", "site": "cornershop.example", "cart_total_cents": 2400, "cart_item_names": ["Desk Fidget Cube"],  "outcome": "proceeded" },
+  { "nudge_id": "n-03", "days_ago": 9,  "stage": "cart",     "site": "cornershop.example", "cart_total_cents": 1299, "cart_item_names": ["Novelty Mug"],       "outcome": "declined" },
+  { "nudge_id": "n-04", "days_ago": 16, "stage": "checkout", "site": "cornershop.example", "cart_total_cents": 6000, "cart_item_names": ["Bluetooth Speaker"], "outcome": "declined" },
+  { "nudge_id": "n-05", "days_ago": 20, "stage": "checkout", "site": "cornershop.example", "cart_total_cents": 2200, "cart_item_names": ["Graphic Tee"],       "outcome": "abandoned" }
+]

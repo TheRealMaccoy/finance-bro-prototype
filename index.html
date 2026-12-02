@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finance Bro prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <p class="proto-note">
+    Finance Bro: clickable prototype for rapid prototyping (AI-generated, not the submitted extension).
+    The shop is fictional and all data is mock JSON. Click <strong>Finance Bro</strong> in the toolbar to open the popup.
+  </p>
+
+  <div class="browser">
+    <div class="browser-top">
+      <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="toolbar">
+        <button class="nav-btn" data-action="back" aria-label="Back">&larr;</button>
+        <div class="url" id="url">cornershop.example/</div>
+        <button class="ext-btn" id="extBtn" data-action="toggle-popup" aria-expanded="false" aria-controls="popup">
+          <span class="ext-mark" aria-hidden="true">FB</span>
+          <span>Finance Bro</span>
+          <span class="badge" id="badge" hidden></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="viewport" id="viewport">
+      <div id="banner"></div>
+      <main id="page"><p class="muted">Loading mock data…</p></main>
+      <div id="modal-root"></div>
+      <section class="popup" id="popup" aria-label="Finance Bro" hidden></section>
+      <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+
+  <script>if (/[?&]s=/.test(location.search)) { try { localStorage.clear(); } catch (e) {} }</script>
+  <script src="app.js"></script>
+  <script src="states.js"></script>
+</body>
+</html>

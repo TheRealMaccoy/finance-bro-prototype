@@ -1,0 +1,50 @@
+[
+  {
+    "id": "headphones",
+    "name": "Everyday Headphones",
+    "price_cents": 8400,
+    "category": "electronics",
+    "blurb": "Over-ear, wireless, 30-hour battery. Charcoal.",
+    "keywords": ["gadget", "gadgets", "electronics", "tech", "headphones"]
+  },
+  {
+    "id": "finger-caps",
+    "name": "Squirrel Finger Caps",
+    "price_cents": 1299,
+    "category": "novelty",
+    "blurb": "Ten tiny squirrel hands for your fingers. Nobody needs these.",
+    "keywords": ["novelty", "toy", "toys", "gag", "gift", "gifts", "finger caps"]
+  },
+  {
+    "id": "charger",
+    "name": "Fast Phone Charger",
+    "price_cents": 3499,
+    "category": "electronics",
+    "blurb": "65W USB-C wall charger with a two-metre cable.",
+    "keywords": ["gadget", "gadgets", "electronics", "tech", "charger"]
+  },
+  {
+    "id": "tee",
+    "name": "Plain Cotton Tee",
+    "price_cents": 2800,
+    "category": "clothing",
+    "blurb": "Heavyweight cotton, relaxed fit. Black.",
+    "keywords": ["clothes", "clothing", "shirt", "shirts", "fashion"]
+  },
+  {
+    "id": "towels",
+    "name": "Paper Towels, 12 Rolls",
+    "price_cents": 2199,
+    "category": "household",
+    "blurb": "Two-ply, select-a-size sheets.",
+    "keywords": ["household", "paper towels", "cleaning"]
+  },
+  {
+    "id": "coffee",
+    "name": "Whole Bean Coffee, 2 lb",
+    "price_cents": 1899,
+    "category": "groceries",
+    "blurb": "Medium roast. Chocolate and toasted nut notes.",
+    "keywords": ["coffee", "groceries", "food", "snacks"]
+  }
+]
